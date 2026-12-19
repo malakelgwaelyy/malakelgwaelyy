@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Malak
 
-<!--
-**malakelgwaelyy/malakelgwaelyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Second-year Computer Science student at Alexandria University, Faculty of Computers and Data Science. I'm in Alexandria, Egypt, and I build full stack end to end, with machine learning and AI next.
 
-Here are some ideas to get you started:
+## What I've built
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is | Built with |
+| --- | --- | --- |
+| LifeOS | A personal operating system for goals, projects, tasks, habits and study sessions, with accounts and per-user cloud sync | JavaScript, Firebase Auth, Firestore |
+| Almarai Protein Max Gallery | Arabic RTL gallery of the in-store displays, one page per branch, with a lightbox | HTML, CSS, JavaScript |
+| Portfolio | The site that holds the rest of it | React, Vite |
+
+## Tools
+
+JavaScript · TypeScript · Python · SQL · R · Flask · React · Firebase · Pandas · NumPy · scikit-learn · Git
+
+## Elsewhere
+
+[Portfolio](https://malakelgwaely-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/malakelgwaely5483b1276) · [Email](mailto:malakelgwaelyy@gmail.com)
